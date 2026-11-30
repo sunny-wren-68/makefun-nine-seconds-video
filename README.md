@@ -1,3 +1,7 @@
+[![make.fun · post-x-nine-seconds-before-the-20261129-0600](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+[![rank](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/sunny-wren-68/makefun-nine-seconds-video/rank.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+[![reward](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/sunny-wren-68/makefun-nine-seconds-video/reward.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+
 # Nine seconds before the deadline — video entry
 
 An entry for make.fun's bounty
